@@ -14,27 +14,29 @@ I am interested in finance, business strategy, financial analysis, and digital i
 
 Education
 
-* University: Srinakharinwirot University
-* Faculty: Faculty of Business Administration for Society
-* Major: Finance
-* GPAX: 3.21
+- University: Srinakharinwirot University
+- Faculty: Faculty of Business Administration for Society
+- Major: Finance
+- GPAX: 3.21
 
 Skills
 
-* Microsoft Excel
-* Microsoft PowerPoint
-* Financial Analysis
-* Communication
-* Teamwork
-* Problem-Solving
+- Microsoft Excel
+- Microsoft PowerPoint
+- Financial Analysis
+- Communication
+- Teamwork
+- Problem-Solving
 
 Career Interests
 
-* Finance & Investment
-* Business Development
-* Digital Transformation
-* Data Analysis
+- Finance & Investment
+- Business Development
+- Digital Transformation
+- Data Analysis
 
-Contact
+Contact :
+Email : khemnutt.ck@gmail.com
+Tel.063-961-9644 
 
 Thank you for visiting my portfolio!
